@@ -6,7 +6,7 @@ import {
   Settings,
 } from "@hugeicons/core-free-icons";
 import { Button } from "@/components/ui/button";
-import { cn } from "@/lib/utils";
+import { cn } from "cn"
 import { HugeiconsIcon } from "@hugeicons/react";
 
 type TabType = "account" | "stream" | "manager" | "comments" | "settings";

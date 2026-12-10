@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { cn } from "@/lib/utils";
+import { cn } from "cn"
 import { Spinner } from "@/components/ui/spinner";
 
 type LoadingButtonProps = React.ComponentProps<typeof Button> & {

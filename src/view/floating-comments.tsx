@@ -21,7 +21,7 @@ import { Input } from "@/components/ui/input";
 import { Slider } from "@/components/ui/slider";
 import { Spinner } from "@/components/ui/spinner";
 import { getContributionRank, sendComment } from "@/api/live";
-import { cn } from "@/lib/utils";
+import { cn } from "cn"
 import { useConfigStore } from "@/store/config";
 import { useWsStore } from "@/store/ws";
 import type { Comment } from "@/types/comment";
